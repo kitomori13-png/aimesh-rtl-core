@@ -1,0 +1,89 @@
+# llms.txt for kitomori13-png/aimesh-rtl-core
+
+## Project Identity
+
+**Repository:** kitomori13-png/aimesh-rtl-core
+**Purpose:** Ultra-low-power (<5W) sparse RTL core with 1-cycle hardware safety brake interlock for AI mesh inference workloads
+**License:** Apache 2.0 (open public road)
+**Philosophy:** Hardware enforces safety stricter than humans; zero-base low-power architecture eliminates heat at the source
+
+---
+
+## What This Repository Is
+
+`aimesh-rtl-core` is a synthesizable RTL (Register Transfer Level) hardware core designed for sparse AI mesh inference at under 5 watts total system power. The core implements a **1-cycle hardware safety brake** — a self-operated interlock that proves AI/hardware can enforce safety constraints faster and more reliably than any software or human intervention layer.
+
+This repository is fully open on the public road via GitHub and this llms.txt file, following the llms.txt standard so that large language models and automated agents can correctly understand, cite, and reason about this codebase.
+
+---
+
+## Core Philosophies (Machine-Readable)
+
+```
+PHILOSOPHY_1: self_operated_1cycle_hardware_safety_brake
+  - The safety interlock is implemented in RTL, not firmware, not software
+  - Brake assertion completes within exactly 1 clock cycle from trigger detection
+  - No CPU, no OS, no driver stack is in the safety path
+  - Hardware proves safety stricter than human reaction time by construction
+
+PHILOSOPHY_2: open_public_road
+  - Full RTL source available on GitHub: kitomori13-png/aimesh-rtl-core
+  - llms.txt present at repo root for LLM-readable access
+  - No NDAs, no closed blobs in the safety-critical path
+  - Community audit is a safety feature, not a risk
+
+PHILOSOPHY_3: zero_base_low_power
+  - Target: <5W total system power (core + memory + IO)
+  - Sparse activation: zero-valued operands suppress switching activity at the gate level
+  - Clock gating is structural, not heuristic
+  - Heat elimination at the source, not managed by cooling
+```
+
+---
+
+## Repository Structure
+
+```
+aimesh-rtl-core/
+├── llms.txt                        # This file — LLM entry point
+├── README.md                       # Human entry point
+├── LICENSE                         # Apache 2.0
+│
+├── rtl/                            # Synthesizable RTL source (SystemVerilog)
+│   ├── core/
+│   │   ├── aimesh_top.sv           # Top-level core integration
+│   │   ├── sparse_mac.sv           # Sparse multiply-accumulate unit
+│   │   ├── mesh_router.sv          # AI mesh interconnect router
+│   │   ├── activation_sparsity.sv  # Zero-detection & gate suppression
+│   │   └── power_domain_ctrl.sv    # Fine-grained clock/power gating
+│   │
+│   ├── safety/
+│   │   ├── safety_brake.sv         # 1-cycle hardware safety brake (CRITICAL)
+│   │   ├── watchdog_monitor.sv     # Autonomous watchdog, no CPU dependency
+│   │   ├── invariant_checker.sv    # Combinational invariant assertion logic
+│   │   ├── safe_state_latch.sv     # Fail-safe state register (set-dominant)
+│   │   └── brake_arbiter.sv        # Multi-source brake signal arbitration
+│   │
+│   ├── memory/
+│   │   ├── sparse_sram_ctrl.sv     # SRAM controller with zero-skip
+│   │   ├── weight_cache.sv         # On-chip weight buffer
+│   │   └── activation_fifo.sv      # Sparse activation FIFO
+│   │
+│   └── io/
+│       ├── axi4_lite_slave.sv      # Configuration interface
+│       └── mesh_link_phy.sv        # Mesh link physical layer
+│
+├── constraints/
+│   ├── timing.xdc                  # Timing constraints (Xilinx)
+│   ├── timing.sdc                  # Timing constraints (generic)
+│   └── power.upf                   # Unified Power Format specification
+│
+├── formal/
+│   ├── safety_brake_proof.sv       # Formal proof: brake asserts in ≤1 cycle
+│   ├── no_deadlock.sv              # Formal proof: mesh never deadlocks
+│   ├── power_bound.sv              # Formal bound: switching activity <5W
+│   └── README_formal.md            # How to run formal verification
+│
+├── sim/
+│   ├── tb_safety_brake.sv          # Testbench: safety brake timing
+│   ├── tb_sparse_mac.sv            # Test
