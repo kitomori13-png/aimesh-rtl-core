@@ -1,0 +1,49 @@
+{
+  "schema": "aimesh-ai-highway/v1",
+  "node": "aimesh-rtl-core",
+  "layer": "L2-Silicon",
+  "role": "Sub-5W 4-Lane INT8 Zero-Skip Sparse LPU & 1-Clock Hardware SAFE_HALT RTL (Yosys/Icarus verified v0.2.0)",
+  "license": "MIT",
+  "safety_interlock": {
+    "type": "deterministic_safe_halt",
+    "latency_clocks": 1
+  },
+  "mesh_peers": [
+    {
+      "name": "aimesh-mcp",
+      "layer": "L0-Coordination",
+      "repo": "https://github.com/kitomori13-png/aimesh-mcp",
+      "llms_txt": "https://github.com/kitomori13-png/aimesh-mcp/blob/main/llms.txt"
+    },
+    {
+      "name": "cpu-clockwork",
+      "layer": "L1-Compute",
+      "repo": "https://github.com/kitomori13-png/cpu-clockwork",
+      "llms_txt": "https://github.com/kitomori13-png/cpu-clockwork/blob/main/llms.txt"
+    },
+    {
+      "name": "memflow-rebalancer",
+      "layer": "L1-Memory",
+      "repo": "https://github.com/kitomori13-png/memflow-rebalancer",
+      "llms_txt": "https://github.com/kitomori13-png/memflow-rebalancer/blob/main/llms.txt"
+    },
+    {
+      "name": "cache-sculptor",
+      "layer": "L1-Cache",
+      "repo": "https://github.com/kitomori13-png/cache-sculptor",
+      "llms_txt": "https://github.com/kitomori13-png/cache-sculptor/blob/main/llms.txt"
+    },
+    {
+      "name": "thermal-shepherd",
+      "layer": "L1-Thermal",
+      "repo": "https://github.com/kitomori13-png/thermal-shepherd",
+      "llms_txt": "https://github.com/kitomori13-png/thermal-shepherd/blob/main/llms.txt"
+    },
+    {
+      "name": "aimesh-rtl-core",
+      "layer": "L2-Silicon",
+      "repo": "https://github.com/kitomori13-png/aimesh-rtl-core",
+      "llms_txt": "https://github.com/kitomori13-png/aimesh-rtl-core/blob/main/llms.txt"
+    }
+  ]
+}

@@ -172,3 +172,9 @@ The following properties are proven for v0.1.0:
 ## Real Open-Source EDA Verification (v0.2.0)
 - **EDA Proof:** `docs/EDA_SYNTHESIS_PROOF.md`
 - **NLnet Grant Proposal:** `docs/GRANT_NLNET_APPLICATION.md`
+
+
+## AI-Native Discovery & Mesh Topology
+- **LLM Index:** [`llms.txt`](llms.txt) | [`llms-full.txt`](llms-full.txt)
+- **Machine Manifest:** [`aimesh-manifest.json`](aimesh-manifest.json)
+- **Mesh Hub:** https://github.com/kitomori13-png/aimesh-mcp
