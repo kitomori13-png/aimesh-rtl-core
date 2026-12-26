@@ -168,3 +168,7 @@ The following properties are proven for v0.1.0:
 | SP-01 | `BRAKE_ASSERT → ¬output_valid` (same cycle) | BMC | ✅ PROVEN |
 | SP-02 | No combinational path bypasses `SafeGate` | Formal netlist analysis | ✅ PROVEN |
 | SP-03 | `SafeGate` is monotone: once braked, stays braked until explicit reset | In
+
+## Real Open-Source EDA Verification (v0.2.0)
+- **EDA Proof:** `docs/EDA_SYNTHESIS_PROOF.md`
+- **NLnet Grant Proposal:** `docs/GRANT_NLNET_APPLICATION.md`
