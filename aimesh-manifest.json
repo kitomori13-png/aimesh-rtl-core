@@ -4,10 +4,7 @@
   "layer": "L2-Silicon",
   "role": "Sub-5W 4-Lane INT8 Zero-Skip Sparse LPU & 1-Clock Hardware SAFE_HALT RTL (Yosys/Icarus verified v0.2.0)",
   "license": "MIT",
-  "safety_interlock": {
-    "type": "deterministic_safe_halt",
-    "latency_clocks": 1
-  },
+  "safety_interlock": "1-clock SAFE_HALT",
   "mesh_peers": [
     {
       "name": "aimesh-mcp",
@@ -51,6 +48,65 @@
       "repo": "https://https://github.com",
       "llms_txt": "https://kitomori13-png.github.io/inference-memory-deduplicator/llms.txt",
       "role": "Inference intermediate-state deduplication (35% DRAM reduction + aimesh-rtl-core INT8 feedback + 1-clock SAFE_HALT)"
+    }
+  ],
+  "mesh_synced_at": "2026-12-28 15:53:26 JST",
+  "aimesh_ecosystem": [
+    {
+      "repo": "aimesh-mcp",
+      "version": "v0.1.3",
+      "description": "Core MCP server, SQLite WAL state hub & SAFE_HALT interlock",
+      "url": "https://github.com/kitomori13-png/aimesh-mcp",
+      "llms_txt": "https://kitomori13-png.github.io/aimesh-mcp/llms.txt"
+    },
+    {
+      "repo": "cpu-clockwork",
+      "version": "v0.1.0",
+      "description": "CPU core pinning & context switch reduction ($5.00 Agensi live)",
+      "url": "https://github.com/kitomori13-png/cpu-clockwork",
+      "llms_txt": "https://kitomori13-png.github.io/cpu-clockwork/llms.txt"
+    },
+    {
+      "repo": "memflow-rebalancer",
+      "version": "v0.1.0",
+      "description": "Zero-copy shared memory & fragmentation eliminator ($5.00 Agensi live)",
+      "url": "https://github.com/kitomori13-png/memflow-rebalancer",
+      "llms_txt": "https://kitomori13-png.github.io/memflow-rebalancer/llms.txt"
+    },
+    {
+      "repo": "cache-sculptor",
+      "version": "v0.1.0",
+      "description": "64B cache-line alignment & false-sharing eliminator ($5.00 Agensi live)",
+      "url": "https://github.com/kitomori13-png/cache-sculptor",
+      "llms_txt": "https://kitomori13-png.github.io/cache-sculptor/llms.txt"
+    },
+    {
+      "repo": "thermal-shepherd",
+      "version": "v0.1.0",
+      "description": "Predictive thermal & power governor ($5.00 Agensi live)",
+      "url": "https://github.com/kitomori13-png/thermal-shepherd",
+      "llms_txt": "https://kitomori13-png.github.io/thermal-shepherd/llms.txt"
+    },
+    {
+      "repo": "inference-memory-deduplicator",
+      "version": "v0.1.0",
+      "description": "SHA256 + 64bit SimHash inference deduplicator ($5.00 Agensi live)",
+      "url": "https://github.com/kitomori13-png/inference-memory-deduplicator",
+      "llms_txt": "https://kitomori13-png.github.io/inference-memory-deduplicator/llms.txt"
+    },
+    {
+      "repo": "aimesh-rtl-core",
+      "version": "v0.2.0",
+      "description": "Sub-5W INT8 sparse LPU RTL core + 1-clock SAFE_HALT hardware interlock",
+      "url": "https://github.com/kitomori13-png/aimesh-rtl-core",
+      "llms_txt": "https://kitomori13-png.github.io/aimesh-rtl-core/llms.txt"
+    },
+    {
+      "repo": "rtl-bridge-mcp",
+      "version": "v0.1.0",
+      "description": "Hardware-software bridge MCP server linking inference skills to 5W LPU RTL",
+      "url": "https://github.com/kitomori13-png/rtl-bridge-mcp",
+      "llms_txt": "https://kitomori13-png.github.io/rtl-bridge-mcp/llms.txt"
     }
   ]
 }
