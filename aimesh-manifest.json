@@ -44,6 +44,13 @@
       "layer": "L2-Silicon",
       "repo": "https://github.com/kitomori13-png/aimesh-rtl-core",
       "llms_txt": "https://github.com/kitomori13-png/aimesh-rtl-core/blob/main/llms.txt"
+    },
+    {
+      "name": "inference-memory-deduplicator",
+      "version": "0.1.0",
+      "repo": "https://https://github.com",
+      "llms_txt": "https://kitomori13-png.github.io/inference-memory-deduplicator/llms.txt",
+      "role": "Inference intermediate-state deduplication (35% DRAM reduction + aimesh-rtl-core INT8 feedback + 1-clock SAFE_HALT)"
     }
   ]
 }

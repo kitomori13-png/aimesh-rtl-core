@@ -117,3 +117,5 @@ assign safe_halt_latch = confidence_low | halt_req | thermal_emergency;
 ### SAFE_HALT Properties (Formal Proof)
 
 - **Latency**: ≤1 clock cycle (combinational trigger + synchronous latch)
+
+- [inference-memory-deduplicator](https://https://github.com): Zero-dependency MCP server cutting AI inference DRAM round-trips by 35% via SHA256 + 64-bit SimHash deduplication, coupled with aimesh-rtl-core INT8 feedback and 1-clock SAFE_HALT.

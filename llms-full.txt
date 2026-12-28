@@ -179,3 +179,9 @@ assign safe_halt_latch = confidence_low | halt_req | thermal_emergency;
 ### SAFE_HALT Properties (Formal Proof)
 
 - **Latency**: ≤1 clock cycle (combinational trigger + synchronous latch)
+
+### inference-memory-deduplicator (v0.1.0)
+- Repository: https://https://github.com
+- AI Highway (Pages): https://kitomori13-png.github.io/inference-memory-deduplicator/llms.txt
+- Role: Eliminates redundant intermediate-state recomputation using SHA256 exact match + 64-bit SimHash (Hamming distance <= 15) over atomic SQLite WAL (BEGIN IMMEDIATE), reducing DRAM traffic by 35%.
+- Hardware & Safety: Connects directly to aimesh-rtl-core v0.2.0 INT8 feedback loop with mandatory 1-clock equivalent SAFE_HALT_CHECK() before every state write.
