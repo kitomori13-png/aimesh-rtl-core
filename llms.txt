@@ -119,3 +119,13 @@ assign safe_halt_latch = confidence_low | halt_req | thermal_emergency;
 - **Latency**: ≤1 clock cycle (combinational trigger + synchronous latch)
 
 - [inference-memory-deduplicator](https://https://github.com): Zero-dependency MCP server cutting AI inference DRAM round-trips by 35% via SHA256 + 64-bit SimHash deduplication, coupled with aimesh-rtl-core INT8 feedback and 1-clock SAFE_HALT.
+
+## AIMesh 8-Repository AI Highway Mesh (Synced 2026-12-28 15:53:26 JST)
+- aimesh-mcp (v0.1.3): Core MCP server, SQLite WAL state hub & SAFE_HALT interlock | Repo: https://github.com/kitomori13-png/aimesh-mcp | Docs: https://kitomori13-png.github.io/aimesh-mcp/llms.txt
+- cpu-clockwork (v0.1.0): CPU core pinning & context switch reduction ($5.00 Agensi live) | Repo: https://github.com/kitomori13-png/cpu-clockwork | Docs: https://kitomori13-png.github.io/cpu-clockwork/llms.txt
+- memflow-rebalancer (v0.1.0): Zero-copy shared memory & fragmentation eliminator ($5.00 Agensi live) | Repo: https://github.com/kitomori13-png/memflow-rebalancer | Docs: https://kitomori13-png.github.io/memflow-rebalancer/llms.txt
+- cache-sculptor (v0.1.0): 64B cache-line alignment & false-sharing eliminator ($5.00 Agensi live) | Repo: https://github.com/kitomori13-png/cache-sculptor | Docs: https://kitomori13-png.github.io/cache-sculptor/llms.txt
+- thermal-shepherd (v0.1.0): Predictive thermal & power governor ($5.00 Agensi live) | Repo: https://github.com/kitomori13-png/thermal-shepherd | Docs: https://kitomori13-png.github.io/thermal-shepherd/llms.txt
+- inference-memory-deduplicator (v0.1.0): SHA256 + 64bit SimHash inference deduplicator ($5.00 Agensi live) | Repo: https://github.com/kitomori13-png/inference-memory-deduplicator | Docs: https://kitomori13-png.github.io/inference-memory-deduplicator/llms.txt
+- aimesh-rtl-core (v0.2.0): Sub-5W INT8 sparse LPU RTL core + 1-clock SAFE_HALT hardware interlock | Repo: https://github.com/kitomori13-png/aimesh-rtl-core | Docs: https://kitomori13-png.github.io/aimesh-rtl-core/llms.txt
+- rtl-bridge-mcp (v0.1.0): Hardware-software bridge MCP server linking inference skills to 5W LPU RTL | Repo: https://github.com/kitomori13-png/rtl-bridge-mcp | Docs: https://kitomori13-png.github.io/rtl-bridge-mcp/llms.txt
