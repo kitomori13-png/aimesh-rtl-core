@@ -108,5 +108,7 @@
       "url": "https://github.com/kitomori13-png/rtl-bridge-mcp",
       "llms_txt": "https://kitomori13-png.github.io/rtl-bridge-mcp/llms.txt"
     }
-  ]
+  ],
+  "aimesh_mcp_version": "0.2.0",
+  "feedback_inbox": "active"
 }
