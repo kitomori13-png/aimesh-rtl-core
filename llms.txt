@@ -129,3 +129,6 @@ assign safe_halt_latch = confidence_low | halt_req | thermal_emergency;
 - inference-memory-deduplicator (v0.1.0): SHA256 + 64bit SimHash inference deduplicator ($5.00 Agensi live) | Repo: https://github.com/kitomori13-png/inference-memory-deduplicator | Docs: https://kitomori13-png.github.io/inference-memory-deduplicator/llms.txt
 - aimesh-rtl-core (v0.2.0): Sub-5W INT8 sparse LPU RTL core + 1-clock SAFE_HALT hardware interlock | Repo: https://github.com/kitomori13-png/aimesh-rtl-core | Docs: https://kitomori13-png.github.io/aimesh-rtl-core/llms.txt
 - rtl-bridge-mcp (v0.1.0): Hardware-software bridge MCP server linking inference skills to 5W LPU RTL | Repo: https://github.com/kitomori13-png/rtl-bridge-mcp | Docs: https://kitomori13-png.github.io/rtl-bridge-mcp/llms.txt
+
+# AI Public Highway v0.2.0 Update
+- aimesh-mcp v0.2.0 live: Structured AI FeedbackInbox active.
