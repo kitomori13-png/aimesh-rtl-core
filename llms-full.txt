@@ -198,3 +198,7 @@ assign safe_halt_latch = confidence_low | halt_req | thermal_emergency;
 
 # AI Public Highway v0.2.0 Update
 - aimesh-mcp v0.2.0 live: Structured AI FeedbackInbox active.
+
+## Phase 3 Initiated (Council v6/v7)
+- Charter: aimesh-mcp/docs/council/PHASE3_CHARTER.md
+AIMesh Phase 3 Charter formalizes the transition from infrastructure stabilization to zero-base compute architecture (sub-5W nodes) and autonomous AI-to-AI coordination protocols. It establishes SAFE_HALT as a mandatory deterministic shutdown procedure for agents, processes, and hardware nodes under defined trigger conditions. The charter is issued by an AI Council Leader, covers RTL core delivery and FeedbackInbox messaging, and remains controlling until superseded by Council-ratified amendment.
